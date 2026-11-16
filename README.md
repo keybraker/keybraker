@@ -14,21 +14,50 @@
   </div> -->
 </div>
 
-##### Things I have designed and created
-* __[reSkroutzed](https://github.com/keybraker/reSkroutzed)__ _(make skroutz great again, download for __[chrome](https://chromewebstore.google.com/detail/reskroutzed/amglnkndjeoojnjjeepeheobhneeogcl)__ or __[firefox](https://addons.mozilla.org/en-US/firefox/addon/reskroutzed/)__)_
-* __[sinemas.gr](https://sinemas.gr)__ _(all movie showtimes for cinemas in Greece)_
-* __[salaryzer.com](https://www.salaryzer.com)__ _(the most complete salary analysis)_
-* __[anamnesis.page](https://www.anamnesis.page)__ _(create the checklists for your life)_
-* __[mediarizer 2](https://github.com/keybraker/mediarizer-2)__ _(a media organising command tool)_
-* __[medwork.gr](https://medwork.gr)__ _(corporate website)_
+<br>
+    
+<table>
+  <tr>
+    <th width="200">Project</th>
+    <th width="2000">Description</th>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/keybraker/reSkroutzed">reSkroutzed</a></b></td>
+    <td><i>make skroutz great again (download for <b><a href="https://chromewebstore.google.com/detail/reskroutzed/amglnkndjeoojnjjeepeheobhneeogcl">chrome</a></b> or <b><a href="https://addons.mozilla.org/en-US/firefox/addon/reskroutzed/">firefox</a></b>)</i></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://sinemas.gr">sinemas.gr</a></b></td>
+    <td><i>all movie showtimes for cinemas in Greece</i></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://www.salaryzer.com">salaryzer.com</a></b></td>
+    <td><i>the most complete salary analysis</i></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://www.anamnesis.page">anamnesis.page</a></b></td>
+    <td><i>create the checklists for your life</i></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/keybraker/mediarizer-2">mediarizer 2</a></b></td>
+    <td><i>a media organising command tool</i></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://medwork.gr">medwork.gr</a></b></td>
+    <td><i>corporate website fir Medwork CRO</i></td>
+  </tr>
+</table>
 
-> Read more about me on my __[personal website](https://itsiakkas.com)__ _(my personal website)_
+<br>
+
+<div align="center" style="display: flex; justify-content: center; align-items: center; width: 100%; font-size: 60px;">
+  <i><b>My work <b>in my own screenshots</b></i>
+</div>
 
 <br>
 
 |   |  |
 | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| [sinemas](https://www.sinemas.gr/heraklion) | [reSkroutzed](https://github.com/keybraker/reSkroutzed) |
+| [sinemas](https://www.sinemas.gr/heraklion) | [reSkroutzed](https://github.com/keybraker/reSkroutzed) <i>(download for <b><a href="https://chromewebstore.google.com/detail/reskroutzed/amglnkndjeoojnjjeepeheobhneeogcl">chrome</a></b> or <b><a href="https://addons.mozilla.org/en-US/firefox/addon/reskroutzed/">firefox</a></b>)</i>|
 | ![414030183-eabdd666-b875-49cd-98d7-25a93209115a](https://github.com/user-attachments/assets/5080c881-9879-4fea-acab-d39df676568a) | ![reSkroutzed](https://github.com/user-attachments/assets/e327981b-38f7-42f2-854f-09efd69bdcd8) |
 | [salaryzer](https://www.salaryzer.com) | [anamnesis](https://www.anamnesis.page) |
 | ![salaryzer](https://github.com/user-attachments/assets/9ec2c985-bd70-41cb-a479-928a8d5eb710) | ![anamnesis](https://github.com/user-attachments/assets/1d31011e-3ca2-4672-bce0-e93a4388a15c) |
@@ -43,5 +72,5 @@
 <br>
 
 <div align="center" style="display: flex; justify-content: center; align-items: center; width: 100%; font-size: 60px;">
-  <i><b>A day in the life</b>, of yet another <b>software engineer</b></i>
+  <i><b>A day in the life</b>, of yet another <b>programmer</b></i>
 </div>
