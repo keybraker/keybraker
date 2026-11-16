@@ -50,7 +50,7 @@
 <br>
 
 <div align="center" style="display: flex; justify-content: center; align-items: center; width: 100%; font-size: 60px;">
-  <i><b>My work <b>in my own screenshots</b></i>
+  <i><b>My work <b>in my own showcase</b></i>
 </div>
 
 <br>
