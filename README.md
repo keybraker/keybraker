@@ -17,10 +17,10 @@
 ##### Things I have designed and created
 * __[reSkroutzed](https://github.com/keybraker/reSkroutzed)__ _(make skroutz great again, download for __[chrome](https://chromewebstore.google.com/detail/reskroutzed/amglnkndjeoojnjjeepeheobhneeogcl)__ or __[firefox](https://addons.mozilla.org/en-US/firefox/addon/reskroutzed/)__)_
 * __[sinemas.gr](https://sinemas.gr)__ _(all movie showtimes for cinemas in Greece)_
-* __[salaryzer.com](https://www.salaryzer.com)__ _(the most complete salary analysis)_
-* __[anamnesis.page](https://www.anamnesis.page)__ _(create the checklists for your life)_
+* __[salaryzer](https://www.salaryzer.com)__ _(the most complete salary analysis)_
+* __[anamnesis](https://www.anamnesis.page)__ _(create the checklists for your life)_
 * __[mediarizer 2](https://github.com/keybraker/mediarizer-2)__ _(a media organising command tool)_
-* __[medwork.gr](https://medwork.gr)__ _(corporate website)_
+* __[medwork](https://medwork.gr)__ _(corporate website)_
 
 > Read more about me on my __[personal website](https://itsiakkas.com)__ _(my personal website)_
 
