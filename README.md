@@ -30,7 +30,7 @@
 | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | [sinemas](https://www.sinemas.gr/heraklion) | [reSkroutzed](https://github.com/keybraker/reSkroutzed) |
 | ![414030183-eabdd666-b875-49cd-98d7-25a93209115a](https://github.com/user-attachments/assets/5080c881-9879-4fea-acab-d39df676568a) | ![reSkroutzed](https://github.com/user-attachments/assets/e327981b-38f7-42f2-854f-09efd69bdcd8) |
-| [salaryzecom](https://www.salaryzer.com) | [anamnesis](https://www.anamnesis.page) |
+| [salaryzer](https://www.salaryzer.com) | [anamnesis](https://www.anamnesis.page) |
 | ![salaryzer](https://github.com/user-attachments/assets/9ec2c985-bd70-41cb-a479-928a8d5eb710) | ![anamnesis](https://github.com/user-attachments/assets/1d31011e-3ca2-4672-bce0-e93a4388a15c) |
 
 <!-- <picture>
