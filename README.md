@@ -20,7 +20,7 @@
 * __[salaryzer.com](https://www.salaryzer.com)__ _(the most complete salary analysis)_
 * __[anamnesis.page](https://www.anamnesis.page)__ _(create the checklists for your life)_
 * __[mediarizer 2](https://github.com/keybraker/mediarizer-2)__ _(a media organising command tool)_
-* __[medwork](https://medwork.gr)__ _(corporate website)_
+* __[medwork.gr](https://medwork.gr)__ _(corporate website)_
 
 > Read more about me on my __[personal website](https://itsiakkas.com)__ _(my personal website)_
 
