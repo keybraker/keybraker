@@ -29,6 +29,12 @@
     <td><b><a href="https://sinemas.gr">sinemas.gr</a></b></td>
     <td><i>all movie showtimes for cinemas in Greece</i></td>
   </tr>
+  
+  <tr>
+    <td><b><a href="https://noisysofa.app">noisysofa.app</a></b></td>
+    <td><i>party games to light up the sofa</i></td>
+  </tr>
+
   <tr>
     <td><b><a href="https://www.salaryzer.com">salaryzer.com</a></b></td>
     <td><i>the most complete salary analysis</i></td>
@@ -61,6 +67,8 @@
 | ![414030183-eabdd666-b875-49cd-98d7-25a93209115a](https://github.com/user-attachments/assets/5080c881-9879-4fea-acab-d39df676568a) | ![reSkroutzed](https://github.com/user-attachments/assets/e327981b-38f7-42f2-854f-09efd69bdcd8) |
 | [salaryzer](https://www.salaryzer.com) | [anamnesis](https://www.anamnesis.page) |
 | ![salaryzer](https://github.com/user-attachments/assets/9ec2c985-bd70-41cb-a479-928a8d5eb710) | ![anamnesis](https://github.com/user-attachments/assets/1d31011e-3ca2-4672-bce0-e93a4388a15c) |
+| [noisysofa.app](https://noisysofa.app) | Coming next |
+| <img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/0135288d-f586-43e6-aa23-650ed0e5f285" /> | <img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/172d8456-b779-4165-83bf-4db531998795" /> |
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark-mode-image.png">
