@@ -68,7 +68,7 @@
 | [salaryzer](https://www.salaryzer.com) | [anamnesis](https://www.anamnesis.page) |
 | ![salaryzer](https://github.com/user-attachments/assets/9ec2c985-bd70-41cb-a479-928a8d5eb710) | ![anamnesis](https://github.com/user-attachments/assets/1d31011e-3ca2-4672-bce0-e93a4388a15c) |
 | [noisysofa.app](https://noisysofa.app) | Coming next |
-| <img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/0135288d-f586-43e6-aa23-650ed0e5f285" /> | <img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/172d8456-b779-4165-83bf-4db531998795" /> |
+| <img width="1920" height="1440" alt="NoisySofa 1x" src="https://github.com/user-attachments/assets/a1c76bd8-8a34-4dc3-b6c9-97ddd90626cb" /> | <img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/172d8456-b779-4165-83bf-4db531998795" /> |
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark-mode-image.png">
