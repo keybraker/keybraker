@@ -61,14 +61,13 @@
 
 <br>
 
-|   |  |
-| -------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| [sinemas](https://www.sinemas.gr/heraklion) | [reSkroutzed](https://github.com/keybraker/reSkroutzed) <i>(download for <b><a href="https://chromewebstore.google.com/detail/reskroutzed/amglnkndjeoojnjjeepeheobhneeogcl">chrome</a></b> or <b><a href="https://addons.mozilla.org/en-US/firefox/addon/reskroutzed/">firefox</a></b>)</i>|
-| ![414030183-eabdd666-b875-49cd-98d7-25a93209115a](https://github.com/user-attachments/assets/5080c881-9879-4fea-acab-d39df676568a) | ![reSkroutzed](https://github.com/user-attachments/assets/e327981b-38f7-42f2-854f-09efd69bdcd8) |
-| [salaryzer](https://www.salaryzer.com) | [anamnesis](https://www.anamnesis.page) |
-| ![salaryzer](https://github.com/user-attachments/assets/9ec2c985-bd70-41cb-a479-928a8d5eb710) | ![anamnesis](https://github.com/user-attachments/assets/1d31011e-3ca2-4672-bce0-e93a4388a15c) |
-| [noisysofa.app](https://noisysofa.app) | Coming next |
-| <img width="1920" height="1440" alt="NoisySofa 1x" src="https://github.com/user-attachments/assets/a1c76bd8-8a34-4dc3-b6c9-97ddd90626cb" /> | <img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/172d8456-b779-4165-83bf-4db531998795" /> |
+| [sinemas](https://www.sinemas.gr/heraklion) | [reSkroutzed](https://github.com/keybraker/reSkroutzed) _(download for **[Chrome](https://chromewebstore.google.com/detail/reskroutzed/amglnkndjeoojnjjeepeheobhneeogcl)** or **[Firefox](https://addons.mozilla.org/en-US/firefox/addon/reskroutzed/)**)_ |
+| :---: | :---: |
+| ![sinemas](https://github.com/user-attachments/assets/5080c881-9879-4fea-acab-d39df676568a) | ![reSkroutzed](https://github.com/user-attachments/assets/e327981b-38f7-42f2-854f-09efd69bdcd8) |
+| **[noisysofa](https://noisysofa.app)** | **[salaryzer](https://www.salaryzer.com)** |
+| ![noisysofa](https://github.com/user-attachments/assets/a1c76bd8-8a34-4dc3-b6c9-97ddd90626cb) | ![salaryzer](https://github.com/user-attachments/assets/9ec2c985-bd70-41cb-a479-928a8d5eb710) |
+| **[anamnesis](https://www.anamnesis.page)** | **Coming next** |
+| ![anamnesis](https://github.com/user-attachments/assets/1d31011e-3ca2-4672-bce0-e93a4388a15c) | ![Coming next](https://github.com/user-attachments/assets/172d8456-b779-4165-83bf-4db531998795) |
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark-mode-image.png">
